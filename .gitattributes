@@ -1,0 +1,5 @@
+*.xlsx binary
+*.csv text
+*.java text
+*.xml text
+*.md text
