@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+.metadata/
+JAVA projects/.metadata/
+*.class
+bin/
+target/
